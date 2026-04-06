@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "881836559462",
+    "project_id": "ayurscan-firebase",
+    "storage_bucket": "ayurscan-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881836559462:android:698b99f33a19f7e4dd31a7",
+        "android_client_info": {
+          "package_name": "com.example.ayurscan_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKQk0b40pHyWGrv1ZPYQO1JLlUu1Kbdxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
