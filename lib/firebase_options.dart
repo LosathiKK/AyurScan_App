@@ -53,7 +53,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCKQk0b40pHyWGrv1ZPYQO1JLlUu1Kbdxg',
+    apiKey: '',
     appId: '1:881836559462:android:698b99f33a19f7e4dd31a7',
     messagingSenderId: '881836559462',
     projectId: 'ayurscan-firebase',
